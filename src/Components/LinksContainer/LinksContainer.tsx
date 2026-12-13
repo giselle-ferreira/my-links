@@ -1,10 +1,15 @@
+import { useLanguage } from '../../i18n/LanguageContext'
 import { Container, LinkBox } from "./style"
 import data from '../../data/links.json'
 
 export const LinksContainer = () => {
+  const { t } = useLanguage()
+
   return (
       <Container>
       {data.map((element) => {
+          const label = element.social === 'cv' ? t.cvLabel : element.description
+
           return(
               <LinkBox
                 href={element.link}
@@ -19,7 +24,7 @@ export const LinksContainer = () => {
                 loading="lazy"
                 decoding="async"
                 />
-                <span>{element.description}</span>
+                <span>{label}</span>
               </LinkBox>        
           )
       })}

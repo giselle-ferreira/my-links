@@ -1,5 +1,6 @@
 import { Backdrop, Container } from './style'
 import { ThemeToggle } from '../ThemeToggle/ThemeToggle'
+import { LanguageSwitcher } from '../LanguageSwitcher/LanguageSwitcher'
 import profilePicture from '/media/profile-picture.jpg'
 
 export const Header = () => {
@@ -7,6 +8,7 @@ export const Header = () => {
     <Container>
       <Backdrop aria-hidden="true" />
       <ThemeToggle />
+      <LanguageSwitcher />
 
       <section> 
         <h1>Giselle Ferreira</h1>

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import { Moon, Sun } from "phosphor-react"
+import { useLanguage } from "../../i18n/LanguageContext"
 import { Button } from "./style"
 
 type Theme = "light" | "dark"
@@ -9,6 +10,7 @@ const getInitialTheme = (): Theme =>
 
 export const ThemeToggle = () => {
     const [theme, setTheme] = useState<Theme>(getInitialTheme)
+    const { t } = useLanguage()
 
     useEffect(() => {
         document.documentElement.dataset.theme = theme
@@ -19,7 +21,7 @@ export const ThemeToggle = () => {
     }, [theme])
 
     const nextTheme = theme === "dark" ? "light" : "dark"
-    const label = `Ativar tema ${nextTheme === "dark" ? "escuro" : "claro"}`
+    const label = theme === "dark" ? t.themeToLight : t.themeToDark
 
     return (
         <Button
