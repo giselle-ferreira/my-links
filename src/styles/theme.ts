@@ -1,0 +1,15 @@
+export const vars = {
+  bg: "var(--bg)",
+  header: "var(--header)",
+  surface: "var(--surface)",
+  surfaceTranslucent: "var(--surface-translucent)",
+  border: "var(--border)",
+  text: "var(--text)",
+  textMuted: "var(--text-muted)",
+  accent: "var(--accent)",
+  accentBorder: "var(--accent-border)",
+  cardShadow: "var(--card-shadow)",
+  cardShadowHover: "var(--card-shadow-hover)",
+  avatarShadow: "var(--avatar-shadow)",
+  iconFilter: "var(--icon-filter)",
+}

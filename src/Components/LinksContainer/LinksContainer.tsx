@@ -9,12 +9,15 @@ export const LinksContainer = () => {
               <LinkBox
                 href={element.link}
                 target="_blank"
+                rel="noopener noreferrer"
                 key={element.link}
                 >
                 <img
                 src={element.img}
-                alt={`Ícone do ${element.social}`}
-                title={`Clique para ir para o ${element.social}`}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                decoding="async"
                 />
                 <span>{element.description}</span>
               </LinkBox>        
