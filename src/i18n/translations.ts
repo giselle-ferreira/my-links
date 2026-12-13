@@ -12,6 +12,7 @@ type Translation = {
     themeToLight: string
     languageGroup: string
     cvLabel: string
+    cvLink: string
 }
 
 export const translations: Record<Language, Translation> = {
@@ -29,7 +30,8 @@ export const translations: Record<Language, Translation> = {
         themeToDark: "Ativar tema escuro",
         themeToLight: "Ativar tema claro",
         languageGroup: "Idioma",
-        cvLabel: "CV"
+        cvLabel: "CV",
+        cvLink: "https://drive.google.com/file/d/1IfgE49VHwxisZLULG9Kb9_47ll9NIH1Q/view?usp=sharing"
     },
     en: {
         title: "Giselle Ferreira | Software Engineer",
@@ -45,6 +47,7 @@ export const translations: Record<Language, Translation> = {
         themeToDark: "Switch to dark theme",
         themeToLight: "Switch to light theme",
         languageGroup: "Language",
-        cvLabel: "Resume"
+        cvLabel: "Resume",
+        cvLink: "https://drive.google.com/file/d/1AUZ_s5SHfBLwp2Ml7mxSz09e58UiZ8W4/view?usp=sharing"
     }
 }

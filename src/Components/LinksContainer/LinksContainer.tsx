@@ -8,14 +8,16 @@ export const LinksContainer = () => {
   return (
       <Container>
       {data.map((element) => {
-          const label = element.social === 'cv' ? t.cvLabel : element.description
+          const isCv = element.social === 'cv'
+          const label = isCv ? t.cvLabel : element.description
+          const href = isCv ? t.cvLink : element.link
 
           return(
               <LinkBox
-                href={element.link}
+                href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                key={element.link}
+                key={element.social}
                 >
                 <img
                 src={element.img}

@@ -43,8 +43,9 @@ export const Backdrop = styled.div`
     position: absolute;
     inset: 0;
     background-color: ${vars.header};
+    background-image: var(--header-gradient);
     border-radius: 0 0 1.4em 1.4em;
-    filter: drop-shadow(0 6px 18px var(--header-shadow));
+    filter: drop-shadow(0 8px 20px var(--header-shadow));
     z-index: -1;
     transition: background-color 0.25s ease;
 
@@ -56,7 +57,7 @@ export const Backdrop = styled.div`
         width: 110px;
         height: 110px;
         border-radius: 50%;
-        background-color: inherit;
+        background-color: ${vars.header};
         transform: translateX(-50%);
     }
 `;
