@@ -1,43 +1,31 @@
 import styled from "styled-components"
 
-export const Group = styled.div`
+export const Button = styled.button`
     position: absolute;
-    top: 4.05em;
-    right: 1.45em;
+    top: 4.1em;
+    right: 1.1em;
     z-index: 3;
-    display: flex;
-    flex-direction: column;
-    gap: 0.55em;
-`
-
-export const FlagButton = styled.button`
     display: grid;
     place-items: center;
-    width: 1.7em;
-    height: 1.7em;
-    padding: 0;
-    overflow: hidden;
+    font-size: inherit;
+    width: 2.4em;
+    height: 2.4em;
     border-radius: 999px;
-    border: 1px solid var(--header-control-border);
     background: var(--header-control-bg);
+    border: 1px solid var(--header-control-border);
+    color: var(--header-text);
+    font-weight: 700;
+    letter-spacing: 0.04em;
     cursor: pointer;
-    opacity: 0.5;
-    transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    transition: color 0.2s ease, border-color 0.2s ease, background-color 0.25s ease;
 
-    svg {
-        display: block;
-        width: 100%;
-        height: 100%;
+    span {
+        font-size: 0.78em;
+        line-height: 1;
     }
 
     &:hover {
-        opacity: 0.85;
-        transform: scale(1.06);
-    }
-
-    &[aria-pressed="true"] {
-        opacity: 1;
+        color: var(--header-control-hover);
         border-color: var(--header-control-hover);
-        box-shadow: 0 0 0 2px var(--header-control-hover);
     }
 `

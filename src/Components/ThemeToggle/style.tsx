@@ -7,6 +7,7 @@ export const Button = styled.button`
     z-index: 3;
     display: grid;
     place-items: center;
+    font-size: inherit;
     width: 2.4em;
     height: 2.4em;
     border-radius: 999px;
